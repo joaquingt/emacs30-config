@@ -1,0 +1,20 @@
+# Packages
+elpa/
+
+# Caches
+.cache/
+request/
+transient/
+tramp
+auto-save-list/
+eshell/
+history
+projects
+.mc-lists.el
+
+# Backups & compiled
+*~
+*.elc
+
+# Misc
+network-security.data
